@@ -1,2 +1,3 @@
-# rohitapp
-an study app
+# studyapp
+an study app which help student to study better 
+and score more
