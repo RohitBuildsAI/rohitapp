@@ -1,0 +1,7 @@
+{
+  "name": "StudyAI",
+  "description": "AI Study Assistant for students - convert PDFs and YouTube videos into summaries, flashcards, practice questions, PYQs, quick revision, and interactive quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
